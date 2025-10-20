@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy
+pysqlite3-binary
+psycopg2-binary
+pydantic-settings
